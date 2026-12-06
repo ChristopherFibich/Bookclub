@@ -54,7 +54,7 @@
         </mxCell>
         <mxCell id="Rfg-E5f_sGU_UzbJPmRZ-26" connectable="0" parent="Rfg-E5f_sGU_UzbJPmRZ-25" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Fragt nach Antworten" vertex="1">
           <mxGeometry relative="1" x="0.025" y="-1" as="geometry">
-            <mxPoint x="-22" y="21" as="offset" />
+            <mxPoint x="2" y="21" as="offset" />
           </mxGeometry>
         </mxCell>
         <mxCell id="Rfg-E5f_sGU_UzbJPmRZ-9" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;DONNERCLAN&lt;/b&gt;" vertex="1">
@@ -115,7 +115,7 @@
           <mxGeometry height="160" width="160" x="990" y="-160" as="geometry" />
         </mxCell>
         <mxCell id="Rfg-E5f_sGU_UzbJPmRZ-23" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;b&gt;STERNENCLAN&lt;/b&gt;" vertex="1">
-          <mxGeometry height="160" width="160" x="386" y="354" as="geometry" />
+          <mxGeometry height="160" width="160" x="330" y="354" as="geometry" />
         </mxCell>
         <mxCell id="Rfg-E5f_sGU_UzbJPmRZ-29" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;&lt;b&gt;HENRY&lt;/b&gt;&lt;/div&gt;&lt;div&gt;Hauskatze&lt;/div&gt;&lt;div&gt;J&lt;/div&gt;&lt;div&gt;Alt&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="160" x="350" y="-880" as="geometry" />
