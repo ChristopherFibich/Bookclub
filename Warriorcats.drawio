@@ -195,8 +195,23 @@
         <mxCell id="S1PifZXm-uvYCBU7BQqR-5" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;&lt;b&gt;KLEINOHR&lt;/b&gt;&lt;/div&gt;&lt;div&gt;DonnerClan&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="160" x="360" y="-640" as="geometry" />
         </mxCell>
-        <mxCell id="S1PifZXm-uvYCBU7BQqR-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;&lt;b&gt;RABENPFOTE&lt;/b&gt;&lt;/div&gt;&lt;div&gt;DonnerClan&lt;/div&gt;&lt;div&gt;Schlüler von&amp;nbsp;&lt;/div&gt;&lt;div&gt;J&lt;/div&gt;" vertex="1">
+        <mxCell id="S1PifZXm-uvYCBU7BQqR-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;&lt;b&gt;RABENPFOTE&lt;/b&gt;&lt;/div&gt;&lt;div&gt;DonnerClan&lt;/div&gt;&lt;div&gt;Schlüler&amp;nbsp;&amp;nbsp;&lt;/div&gt;&lt;div&gt;J&lt;/div&gt;" vertex="1">
           <mxGeometry height="160" width="160" x="1320" y="-880" as="geometry" />
+        </mxCell>
+        <mxCell id="S1PifZXm-uvYCBU7BQqR-7" edge="1" parent="1" source="S1PifZXm-uvYCBU7BQqR-6" style="endArrow=classic;html=1;rounded=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;edgeStyle=orthogonalEdgeStyle;startSize=8;endSize=7;" target="Rfg-E5f_sGU_UzbJPmRZ-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="1400" y="-440" />
+              <mxPoint x="760" y="-440" />
+            </Array>
+            <mxPoint x="1410" y="-590" as="sourcePoint" />
+            <mxPoint x="1460" y="-640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="S1PifZXm-uvYCBU7BQqR-8" connectable="0" parent="S1PifZXm-uvYCBU7BQqR-7" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="Schüler von" vertex="1">
+          <mxGeometry relative="1" x="-0.7559" y="-2" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
