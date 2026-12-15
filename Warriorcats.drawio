@@ -192,6 +192,12 @@
             <mxPoint y="1" as="offset" />
           </mxGeometry>
         </mxCell>
+        <mxCell id="S1PifZXm-uvYCBU7BQqR-5" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;&lt;b&gt;KLEINOHR&lt;/b&gt;&lt;/div&gt;&lt;div&gt;DonnerClan&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="160" x="360" y="-640" as="geometry" />
+        </mxCell>
+        <mxCell id="S1PifZXm-uvYCBU7BQqR-6" parent="1" style="whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;div&gt;&lt;b&gt;RABENPFOTE&lt;/b&gt;&lt;/div&gt;&lt;div&gt;DonnerClan&lt;/div&gt;&lt;div&gt;Schlüler von&amp;nbsp;&lt;/div&gt;&lt;div&gt;J&lt;/div&gt;" vertex="1">
+          <mxGeometry height="160" width="160" x="1320" y="-880" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
